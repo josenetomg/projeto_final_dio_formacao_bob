@@ -1,4 +1,11 @@
 # 🚀 DIO Explorer - Sistema de Comandos Slash
+Desafio:
+Desenvolva o Geo-Explorer, um projeto criado com o apoio do IBM Bob para explorar trilhas de aprendizagem de forma interativa. 
+
+Durante o desafio, você vai organizar a estrutura do projeto, criar uma base fictícia de trilhas, desenvolver comandos para consultar conteúdos, gerar desafios e certificados, validar o funcionamento com testes e documentar toda a solução. 
+
+Ao final, você terá um projeto completo no GitHub, demonstrando como um agente de IA pode apoiar o desenvolvimento sem substituir suas decisões, revisões e aprendizados.
+
 
 Sistema de comandos interativos para explorar trilhas, desafios e certificados da plataforma Digital Innovation One (DIO).
 
